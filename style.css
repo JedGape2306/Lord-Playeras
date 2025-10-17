@@ -1,0 +1,71 @@
+/* ====== Estilo general ====== */
+body {
+  background-color: #121212;
+  color: #ddd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  background-color: #1e1e1e !important;
+}
+.navbar .nav-link:hover {
+  color: #9cc0ff !important;
+}
+
+/* ====== Secciones ====== */
+section {
+  padding: 60px 0;
+}
+
+/* ====== Carrusel ====== */
+.carousel {
+  max-width: 400px;
+  margin: 0 auto;
+}
+.carousel-inner {
+  border-radius: 12px;
+  overflow: hidden;
+}
+.carousel-item {
+  height: 400px;
+}
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #222;
+  border-radius: 12px;
+  display: block;
+}
+
+/* ====== Diferencia visual entre catálogos ====== */
+.carousel-img-anime, .carousel-img-rock {
+  background: #222;
+}
+
+/* ====== Textos ====== */
+h1, h2, h4 {
+  color: #ffffff;
+}
+
+/* ====== Footer ====== */
+footer {
+  background-color: #1a1a1a;
+}
+
+/* ====== Sombras ====== */
+.shadow {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+/* ====== Enlaces ====== */
+a, a:link, a:visited {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+a:hover, a:focus {
+  color: #9cc0ff;
+}
